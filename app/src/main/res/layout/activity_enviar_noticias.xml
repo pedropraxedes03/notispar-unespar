@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/unes_blue"
+        tools:context=".EnviarNoticias">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_principal"
+            android:textSize="30sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginTop="50dp"/>
+
+        <EditText
+            android:id="@+id/editTituloNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_titulo"
+            android:padding="15dp"
+            android:background="@color/white"
+            android:maxLines="1"
+            android:layout_marginTop="50dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"/>
+
+        <EditText
+            android:id="@+id/editNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:hint="@string/hint_noticia"
+            android:padding="15dp"
+            android:background="@color/white"
+            android:gravity="start"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"/>
+
+        <EditText
+            android:id="@+id/editDataNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/white"
+            android:maxLength="10"
+            android:hint="@string/hint_data"
+            android:padding="15dp" />
+
+        <EditText
+            android:id="@+id/editAutorNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_autor"
+            android:padding="15dp"
+            android:background="@color/white"
+            android:maxLines="1"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            />
+
+        <Button
+            android:id="@+id/btPublicarNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_button_publicar"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:padding="15dp"
+            android:backgroundTint="@color/unes_dark_blue"
+            android:layout_margin="20dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btDeslogar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/txt_button_deslogar"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:paddingVertical="10dp"
+                android:paddingHorizontal="20dp"
+                android:backgroundTint="@color/white"
+                android:layout_marginEnd="10dp"/>
+
+            <Button
+                android:id="@+id/btApagarNoticia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/txt_button_apagar_noticia"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:paddingVertical="10dp"
+                android:paddingHorizontal="20dp"
+                android:backgroundTint="@color/white"/>
+
+
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

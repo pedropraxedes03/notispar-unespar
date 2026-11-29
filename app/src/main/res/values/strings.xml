@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NotisparOPTIONS</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="txt_btLoguinADM">LOGIN</string>
+    <string name="txt_btLerNoticias">LER NOTÍCIAS</string>
+    <string name="txt_entrar">Entrar</string>
+    <string name="txt_cadastro">Crie uma conta clicando aqui</string>
+    <string name="title_cadastro">Cadastre - se</string>
+    <string name="titulo_principal">Escreva uma noticia</string>
+    <string name="hint_titulo">Título</string>
+    <string name="hint_noticia">Escreva sua notícia</string>
+    <string name="hint_data">Data de publicação</string>
+    <string name="hint_autor">Autor</string>
+    <string name="txt_button_publicar">Publicar Notícia</string>
+    <string name="txt_button_deslogar">Deslogar</string>
+    <string name="title_activity_news_pager_adapter">NewsPagerAdapter</string>
+    <string name="txt_button_apagar_noticia">Apagar uma notícia</string>
+    <string name="txt_button_excluir_noticia">EXCLUIR</string>
+
+
+
+
+</resources>
