@@ -45,3 +45,10 @@ output-metadata.json
 # OS-specific files
 .DS_Store
 Thumbs.db
+
+# Web Live Preview dependencies & build output
+web-preview/node_modules/
+web-preview/dist/
+*.tsbuildinfo
+.impeccable/
+.impeccable

@@ -6,6 +6,7 @@
 
 **Aplicativo Android de Notícias e Comunicados Acadêmicos • Academic News & Campus Announcements Android App**
 
+[![Live Preview](https://img.shields.io/badge/Live_Preview-Try_in_Browser-174E3B?logo=googlechrome&logoColor=white)](https://pedropraxedes03.github.io/notispar-unespar/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.22-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Android SDK](https://img.shields.io/badge/Android_SDK-24%E2%80%9334-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
@@ -13,7 +14,10 @@
 [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/android-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[**🇧🇷 Português**](#-sobre-o-projeto-pt-br) • [**🇺🇸 English**](#-about-the-project-en) • [**🏗 Arquitetura / Architecture**](#-arquitetura--architecture) • [**🚀 Como Executar / Setup**](#-como-executar--getting-started)
+### 🌐 [Interactive Live Preview & Cloud Firestore Explorer → `pedropraxedes03.github.io/notispar-unespar`](https://pedropraxedes03.github.io/notispar-unespar/)
+*Teste todas as 6 Activities do app Android, publique notícias e inspecione as regras `firestore.rules` direto no navegador — sem precisar instalar o Android Studio! / Experience all 6 Android Activities, publish notices, and inspect `firestore.rules` live in your browser without installing Android Studio!*
+
+[**🌐 Live Preview**](https://pedropraxedes03.github.io/notispar-unespar/) • [**🇧🇷 Português**](#-sobre-o-projeto-pt-br) • [**🇺🇸 English**](#-about-the-project-en) • [**🏗 Arquitetura / Architecture**](#-arquitetura--architecture) • [**🚀 Como Executar / Setup**](#-como-executar--getting-started)
 
 </div>
 
@@ -124,6 +128,7 @@ notispar-unespar/
 │       │   └── DeleteNewsActivity.kt  # Moderação e exclusão com confirmação
 │       └── test/java/com/unespar/notisparoptions/
 │           └── NewsValidatorTest.kt   # Testes unitários JUnit 4
+├── web-preview/                       # Simulador Android interativo + Inspetor Cloud Firestore (Vite + React + TS)
 ├── firestore.rules                    # Regras de segurança do Cloud Firestore
 └── LICENSE                            # Licença MIT
 ```
